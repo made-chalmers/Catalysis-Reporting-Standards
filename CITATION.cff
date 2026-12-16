@@ -1,9 +1,9 @@
-# Draft for co-author review. Co-authors are added in alphabetical order between
-# the first and the last author, and the DOI is added when the record is archived.
 cff-version: 1.2.0
 message: "If you use this protocol, please cite this record. The associated article is in preparation."
 title: "A reporting protocol for learning-ready experimental catalysis data"
 version: "1.0.0"
+date-released: 2026-12-16
+repository-code: "https://github.com/made-chalmers/Catalysis-Reporting-Standards"
 license: CC-BY-4.0
 authors:
   - family-names: "Klein Moberg"

@@ -34,4 +34,4 @@ The validator checks structure and internal consistency only. It cannot judge wh
 
 ## Citation and licence
 
-Please cite this repository using [CITATION.cff](CITATION.cff); the associated article is in preparation. The protocol text, templates, examples and code are licensed under CC BY 4.0 (see [LICENSE](LICENSE)). Changes between versions, and the reason for each, are listed in [CHANGELOG.md](CHANGELOG.md).
+Please cite this repository using [CITATION.cff](CITATION.cff); the associated article is in preparation. The protocol text, templates, examples and code are licensed under CC BY 4.0 (see [LICENSE](LICENSE)). The OCx24 files in [examples/ocx24/source](examples/ocx24/source) are unchanged copies of the data of Abed et al., Open Catalyst Experiments 2024 (OCx24), arXiv:2411.11783 (2024), redistributed under their own CC BY 4.0 licence; their origin is recorded in [SOURCE.md](examples/ocx24/source/SOURCE.md), and work that uses them should cite that paper. Changes between versions, and the reason for each, are listed in [CHANGELOG.md](CHANGELOG.md).
