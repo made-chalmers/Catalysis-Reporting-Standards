@@ -1,0 +1,20 @@
+column,meaning,unit_ucum,role
+synthesis_outcome,"XRD of the calcined batch, compared with reference patterns. target_formed when only the intended phases are found; unintended_material when other crystalline phases replace the target",,result
+measurement_validity,"valid when the carbon balance is within 97-103% and the reactor passes a leak test after the run",,result
+batch,synthesis batch label within the group,,material
+Pd_wt_pct,nominal Pd loading,%,material
+Cu_wt_pct,nominal Cu loading,%,material
+Ce_wt_pct,nominal Ce loading,%,material
+pretreatment,"treatment in the reactor immediately before the run; none if the sample was used as calcined",,condition
+T_K,"reaction temperature, thermocouple in the catalyst bed",K,condition
+p_bar,total pressure at the reactor inlet,bar,condition
+catalyst_mass_mg,"catalyst mass, 150-250 um sieve fraction, diluted with 200 mg SiC",mg,condition
+flow_mL_min,total feed flow at 273.15 K and 101.325 kPa,mL/min,condition
+y_CO_pct,"CO mole fraction in the feed; the feed also holds 2% N2 as internal standard, balance He",%,condition
+y_O2_pct,O2 mole fraction in the feed,%,condition
+tos_h,time on stream at the end of the run,h,condition
+conv_CO_1h_pct,"CO conversion after 1 h on stream, 1 - (x_CO,out/x_N2,out)/(x_CO,in/x_N2,in). The detection limit of 0.5% is the mean plus three standard deviations of five blank runs",%,result
+conv_CO_end_pct,CO conversion at the end of the run (tos_h); same definition and detection limit as conv_CO_1h_pct,%,result
+C_balance_pct,"(F_CO,out + F_CO2,out)/F_CO,in from calibrated molar flows",%,result
+activity,"active when conv_CO_1h_pct is above the detection limit, otherwise inactive",,result
+stability_conversion,"deactivating when conversion falls by more than 10% (relative) between 1 h and the end of the run; not_assessed for runs of 1 h",,result

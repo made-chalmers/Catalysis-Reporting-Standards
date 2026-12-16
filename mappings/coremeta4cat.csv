@@ -1,0 +1,14 @@
+protocol_field,coremeta4cat_element,status,note
+samples.target and material columns (nominal composition),"CatalystSample, nominal_composition",direct,
+samples.method and synthesis columns,"synthesis slots such as had_input_entity, calcination_final_temperature, calcination_heating_rate",direct,structured synthesis parameters are added as material columns
+samples.parent_id,"sample_pretreatment, sample_state",transformation,a derived sample becomes a sample state
+experiments condition columns (reactor; feed; temperature; pressure; flow),"used_reactor, feed_composition_range, reactor_temperature_range, experiment_pressure, flow_rate",transformation,per-run values become ranges
+data_dictionary.unit_ucum,"unit, has_quantity_type (QUDT)",transformation,UCUM codes are converted to QUDT units
+values written as <limit and the limit method in data_dictionary,"detection_limit, defined for analytical methods",transformation,the limit is attached to a performance value rather than to a method
+experiments.operator,provenance slots such as qualified_attribution,transformation,
+experiments result columns (conversion; selectivity; rates),"has_yield (only yield has a dedicated slot)",extension,
+samples.synthesis_outcome,no counterpart found; had_output_entity links the product sample,extension,
+experiments.execution_status and measurement_validity; optional derived labels,no counterpart found,extension,
+experiments.replicate_group,no counterpart found,extension,
+experiments.purpose and the README section on how the samples were chosen,no counterpart found,extension,
+no counterpart in this protocol,simulation module,not_applicable,

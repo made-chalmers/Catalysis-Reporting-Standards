@@ -1,0 +1,3 @@
+column,meaning,unit_ucum,role
+synthesis_outcome,"EDIT: how the product was identified, for example XRD phase identification of the calcined batch, and when a target counts as formed",,result
+measurement_validity,"EDIT: the checks a valid run passes, for example carbon balance within 97-103% and no leak at the post-run leak test",,result

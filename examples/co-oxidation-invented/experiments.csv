@@ -1,0 +1,8 @@
+experiment_id,sample_id,purpose,execution_status,measurement_validity,replicate_group,instrument,date,files,pretreatment,T_K,p_bar,catalyst_mass_mg,flow_mL_min,y_CO_pct,y_O2_pct,tos_h,conv_CO_1h_pct,conv_CO_end_pct,C_balance_pct,activity,stability_conversion,notes
+E0001,BLANK,blank,completed,valid,NA,flow-reactor-2,2026-03-02,runs/E0001_BLANK_GC.csv,none,423,1.0,0,50,1.0,10.0,1,<0.5,<0.5,99.6,inactive,not_assessed,SiC only
+E0002,HEL-2026-0141,screening,completed,valid,RG-01,flow-reactor-2,2026-03-03,runs/E0002_HEL-2026-0141_GC.csv,"5% H2 in Ar, 573 K, 1 h, 50 mL/min, in situ",423,1.0,50,50,1.0,10.0,1,48.1,48.1,99.2,active,not_assessed,
+E0003,HEL-2026-0141,repeat,completed,valid,RG-01,flow-reactor-2,2026-03-04,runs/E0003_HEL-2026-0141_GC.csv,"5% H2 in Ar, 573 K, 1 h, 50 mL/min, in situ",423,1.0,50,50,1.0,10.0,1,46.9,46.9,99.4,active,not_assessed,new loading of batch B03
+E0004,HEL-2026-0143,control,completed,valid,NA,flow-reactor-2,2026-03-05,runs/E0004_HEL-2026-0143_GC.csv,none,423,1.0,50,50,1.0,10.0,1,<0.5,<0.5,99.5,inactive,not_assessed,
+E0005,HEL-2026-0142,screening,completed,invalid,NA,flow-reactor-2,2026-03-06,runs/E0005_HEL-2026-0142_GC.csv,"5% H2 in Ar, 573 K, 1 h, 50 mL/min, in situ",423,1.0,50,50,1.0,10.0,1,61.0,61.0,88.0,not_assessed,not_assessed,leak at the outlet fitting found after the run; carbon balance 88%
+E0006,HEL-2026-0141,stability,completed,valid,NA,flow-reactor-2,2026-03-14,runs/E0006_HEL-2026-0141_GC.csv,"5% H2 in Ar, 573 K, 1 h, 50 mL/min, in situ",423,1.0,50,50,1.0,10.0,40,48.3,21.5,99.1,active,deactivating,spent catalyst kept as HEL-2026-0141-S1
+E0007,HEL-2026-0144,screening,not_attempted,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,the target PdCu alloy did not form

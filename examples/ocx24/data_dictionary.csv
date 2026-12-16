@@ -1,0 +1,32 @@
+column,meaning,unit_ucum,role
+synthesis_outcome,"not stated in the source, so every attempt is unknown; xrf_max_deviation and xrd_target_phase_found allow a reuser to apply a criterion",,result
+measurement_validity,"not stated in the source, so every run is unknown",,result
+source,synthesis route code of the source: uoft (chemical reduction) or vsp (spark ablation printing),,material
+batch,"synthesis batch: route, batch number and batch date",,material
+target_x_Ag,"target atomic fraction of Ag (nominal, from the sample ID)",1,material
+target_x_Au,"target atomic fraction of Au (nominal, from the sample ID)",1,material
+target_x_Cd,"target atomic fraction of Cd (nominal, from the sample ID)",1,material
+target_x_Cu,"target atomic fraction of Cu (nominal, from the sample ID)",1,material
+target_x_Ga,"target atomic fraction of Ga (nominal, from the sample ID)",1,material
+target_x_Hg,"target atomic fraction of Hg (nominal, from the sample ID)",1,material
+target_x_In,"target atomic fraction of In (nominal, from the sample ID)",1,material
+target_x_Ni,"target atomic fraction of Ni (nominal, from the sample ID)",1,material
+target_x_Pd,"target atomic fraction of Pd (nominal, from the sample ID)",1,material
+target_x_Rh,"target atomic fraction of Rh (nominal, from the sample ID)",1,material
+target_x_Ru,"target atomic fraction of Ru (nominal, from the sample ID)",1,material
+target_x_Sn,"target atomic fraction of Sn (nominal, from the sample ID)",1,material
+target_x_Tl,"target atomic fraction of Tl (nominal, from the sample ID)",1,material
+target_x_Zn,"target atomic fraction of Zn (nominal, from the sample ID)",1,material
+xrf_wafer_composition,composition measured by XRF on the wafer (source column xrf-wafer_formula),,material
+xrf_max_deviation,"largest absolute difference between the XRF wafer composition and the target, over all elements, in atomic fraction; computed in this conversion",1,material
+xrd_target_phase_found,"yes when the source XRD phase analysis lists a solution with a target phase (solutions_target_cifids not empty), no otherwise, NA without XRD",,material
+tested,yes when the sample has electrochemical results in the source; computed in this conversion,,other
+reaction,CO2R: CO2 electroreduction; HER: hydrogen evolution,,condition
+current_density_mA_cm2,"applied total current density, geometric area",mA/cm2,condition
+cell_voltage_V,full-cell voltage,V,result
+fe_H2_pct,"Faradaic efficiency to H2; no detection limit is stated, so a value of 0 cannot be told apart from a value below the limit",%,result
+fe_CO_pct,Faradaic efficiency to CO; detection limit not stated,%,result
+fe_CH4_pct,Faradaic efficiency to CH4; detection limit not stated,%,result
+fe_C2H4_pct,Faradaic efficiency to C2H4; detection limit not stated,%,result
+fe_gas_total_pct,sum of the gas-phase Faradaic efficiencies,%,result
+fe_liquid_by_difference_pct,"100 minus fe_gas_total_pct, as given in the source; liquid products were not measured",%,result

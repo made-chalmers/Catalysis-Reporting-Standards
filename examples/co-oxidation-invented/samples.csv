@@ -1,0 +1,8 @@
+sample_id,target,method,synthesis_outcome,parent_id,batch,Pd_wt_pct,Cu_wt_pct,Ce_wt_pct,date,files,notes
+HEL-2026-0141,1 wt% Pd/Al2O3,"incipient wetness impregnation, dried, calcined in air at 773 K for 4 h",target_formed,NA,B03,1.0,0,0,2026-02-23,samples/HEL-2026-0141_XRD.xy,
+HEL-2026-0142,1 wt% Pd/Al2O3,"incipient wetness impregnation, dried, calcined in air at 773 K for 4 h",target_formed,NA,B04,1.0,0,0,2026-02-24,samples/HEL-2026-0142_XRD.xy,second batch of the HEL-2026-0141 recipe
+HEL-2026-0143,5 wt% Ce/Al2O3,"incipient wetness impregnation, dried, calcined in air at 773 K for 4 h",target_formed,NA,B01,0,0,5.0,2026-02-24,samples/HEL-2026-0143_XRD.xy,control without Pd
+HEL-2026-0144,PdCu alloy on Al2O3,"co-impregnation, dried, calcined in air at 773 K for 4 h",unintended_material,NA,B01,1.0,0.6,0,2026-02-25,samples/HEL-2026-0144_XRD.xy,XRD shows separate Pd and CuO; no PdCu alloy
+HEL-2026-0145,PdCu alloy on Al2O3,colloidal deposition,no_product,NA,B01,1.0,0.6,0,2026-02-26,NA,particles aggregated on washing; nothing was kept
+HEL-2026-0146,PdNi alloy on Al2O3,co-impregnation (planned),not_attempted,NA,NA,1.0,0,0,NA,NA,Ni precursor not available within the project period
+HEL-2026-0141-S1,spent HEL-2026-0141,removed from the reactor after run E0006,NA,HEL-2026-0141,B03,1.0,0,0,2026-03-16,samples/HEL-2026-0141-S1_XRD.xy,spent catalyst after 40 h on stream
