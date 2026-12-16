@@ -4,6 +4,7 @@ title: "A reporting protocol for learning-ready experimental catalysis data"
 version: "1.0.0"
 date-released: 2026-12-16
 repository-code: "https://github.com/made-chalmers/Catalysis-Reporting-Standards"
+doi: "10.5281/zenodo.25282522"
 license: CC-BY-4.0
 authors:
   - family-names: "Klein Moberg"
